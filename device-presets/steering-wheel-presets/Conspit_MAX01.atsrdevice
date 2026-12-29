@@ -1,7 +1,7 @@
 {
   "deviceName": "WheelSetup",
   "presetName": "",
-  "version": "0.9.9415.26472",
+  "version": "2.4.0.0",
   "deviceSettings": {
     "ButtonCount": 7,
     "ButtonOffset": 0,
@@ -27,6 +27,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             -1,
             -1,
@@ -35,6 +36,7 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 1
         },
         {
@@ -50,6 +52,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             0,
             -1,
@@ -58,6 +61,7 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 1
         },
         {
@@ -73,6 +77,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             1,
             -1,
@@ -81,6 +86,7 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 1
         },
         {
@@ -96,6 +102,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             2,
             -1,
@@ -104,6 +111,7 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 1
         },
         {
@@ -119,6 +127,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             -1,
             -1,
@@ -127,6 +136,7 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 1
         },
         {
@@ -142,6 +152,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             3,
             -1,
@@ -150,6 +161,7 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 1
         },
         {
@@ -165,6 +177,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             4,
             -1,
@@ -173,6 +186,7 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 1
         },
         {
@@ -188,6 +202,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             -1,
             -1,
@@ -196,6 +211,7 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 1
         },
         {
@@ -211,6 +227,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             9,
             -1,
@@ -219,6 +236,7 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 1
         },
         {
@@ -234,6 +252,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             8,
             -1,
@@ -242,6 +261,7 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 1
         },
         {
@@ -257,6 +277,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             7,
             -1,
@@ -265,6 +286,7 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 1
         },
         {
@@ -280,6 +302,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             -1,
             -1,
@@ -288,6 +311,7 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 1
         },
         {
@@ -303,6 +327,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             6,
             -1,
@@ -311,6 +336,7 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 1
         },
         {
@@ -326,6 +352,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             5,
             -1,
@@ -334,6 +361,7 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 1
         }
       ],
@@ -351,6 +379,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             -1,
             -1,
@@ -359,6 +388,7 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 2
         },
         {
@@ -367,13 +397,14 @@
             258.86141967773438
           ],
           "Map_Coordinates": [
-            0.5,
+            0.60000000000000009,
             0.66666666666666663
           ],
           "Index": 25,
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             -1,
             -1,
@@ -382,6 +413,7 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 2
         },
         {
@@ -397,6 +429,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             -1,
             -1,
@@ -405,6 +438,7 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 2
         },
         {
@@ -413,13 +447,14 @@
             338.69268798828125
           ],
           "Map_Coordinates": [
-            0.5,
+            0.60000000000000009,
             0.91666666666666663
           ],
           "Index": 26,
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             -1,
             -1,
@@ -428,6 +463,7 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 2
         },
         {
@@ -443,6 +479,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             -1,
             -1,
@@ -451,6 +488,7 @@
           "SetupFlag": false,
           "IsElement": false,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 2
         },
         {
@@ -466,6 +504,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             -1,
             -1,
@@ -474,6 +513,7 @@
           "SetupFlag": false,
           "IsElement": false,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 2
         }
       ],
@@ -491,6 +531,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             -1,
             -1,
@@ -499,6 +540,7 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 6
         },
         {
@@ -514,6 +556,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             -1,
             -1,
@@ -522,6 +565,7 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 6
         },
         {
@@ -537,6 +581,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             -1,
             -1,
@@ -545,6 +590,7 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 6
         },
         {
@@ -560,6 +606,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             -1,
             -1,
@@ -568,6 +615,7 @@
           "SetupFlag": false,
           "IsElement": false,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 6
         }
       ],
@@ -585,6 +633,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             -1,
             -1,
@@ -593,6 +642,7 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 7
         },
         {
@@ -608,6 +658,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             -1,
             -1,
@@ -616,6 +667,7 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 7
         },
         {
@@ -631,6 +683,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             -1,
             -1,
@@ -639,6 +692,7 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 7
         },
         {
@@ -654,6 +708,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             -1,
             -1,
@@ -662,14 +717,15 @@
           "SetupFlag": false,
           "IsElement": false,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 7
         }
       ],
       "RPM": [
         {
           "Coordinates": [
-            0.0,
-            0.0
+            219.2359619140625,
+            50.434860229492188
           ],
           "Map_Coordinates": [
             0.0,
@@ -679,6 +735,7 @@
           "LEDCount": 15,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             -1,
             -1,
@@ -687,6 +744,357 @@
           "SetupFlag": true,
           "IsElement": true,
           "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
+          "Type": 9
+        },
+        {
+          "Coordinates": [
+            237.80450439453125,
+            47.940738677978516
+          ],
+          "Map_Coordinates": [
+            0.0,
+            0.0
+          ],
+          "Index": 0,
+          "LEDCount": 1,
+          "PositionCount": 1,
+          "LedsPerDetent": 1,
+          "EncoderOffset": 0,
+          "InputIDs": [
+            -1,
+            -1,
+            -1
+          ],
+          "SetupFlag": false,
+          "IsElement": false,
+          "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
+          "Type": 9
+        },
+        {
+          "Coordinates": [
+            256.439208984375,
+            45.997459411621094
+          ],
+          "Map_Coordinates": [
+            0.0,
+            0.0
+          ],
+          "Index": 0,
+          "LEDCount": 1,
+          "PositionCount": 1,
+          "LedsPerDetent": 1,
+          "EncoderOffset": 0,
+          "InputIDs": [
+            -1,
+            -1,
+            -1
+          ],
+          "SetupFlag": false,
+          "IsElement": false,
+          "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
+          "Type": 9
+        },
+        {
+          "Coordinates": [
+            275.11468505859375,
+            44.4929084777832
+          ],
+          "Map_Coordinates": [
+            0.0,
+            0.0
+          ],
+          "Index": 0,
+          "LEDCount": 1,
+          "PositionCount": 1,
+          "LedsPerDetent": 1,
+          "EncoderOffset": 0,
+          "InputIDs": [
+            -1,
+            -1,
+            -1
+          ],
+          "SetupFlag": false,
+          "IsElement": false,
+          "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
+          "Type": 9
+        },
+        {
+          "Coordinates": [
+            293.8170166015625,
+            43.371353149414062
+          ],
+          "Map_Coordinates": [
+            0.0,
+            0.0
+          ],
+          "Index": 0,
+          "LEDCount": 1,
+          "PositionCount": 1,
+          "LedsPerDetent": 1,
+          "EncoderOffset": 0,
+          "InputIDs": [
+            -1,
+            -1,
+            -1
+          ],
+          "SetupFlag": false,
+          "IsElement": false,
+          "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
+          "Type": 9
+        },
+        {
+          "Coordinates": [
+            312.53707885742188,
+            42.59759521484375
+          ],
+          "Map_Coordinates": [
+            0.0,
+            0.0
+          ],
+          "Index": 0,
+          "LEDCount": 1,
+          "PositionCount": 1,
+          "LedsPerDetent": 1,
+          "EncoderOffset": 0,
+          "InputIDs": [
+            -1,
+            -1,
+            -1
+          ],
+          "SetupFlag": false,
+          "IsElement": false,
+          "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
+          "Type": 9
+        },
+        {
+          "Coordinates": [
+            331.26773071289062,
+            42.146759033203125
+          ],
+          "Map_Coordinates": [
+            0.0,
+            0.0
+          ],
+          "Index": 0,
+          "LEDCount": 1,
+          "PositionCount": 1,
+          "LedsPerDetent": 1,
+          "EncoderOffset": 0,
+          "InputIDs": [
+            -1,
+            -1,
+            -1
+          ],
+          "SetupFlag": false,
+          "IsElement": false,
+          "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
+          "Type": 9
+        },
+        {
+          "Coordinates": [
+            350.00323486328125,
+            41.999996185302734
+          ],
+          "Map_Coordinates": [
+            0.0,
+            0.0
+          ],
+          "Index": 0,
+          "LEDCount": 1,
+          "PositionCount": 1,
+          "LedsPerDetent": 1,
+          "EncoderOffset": 0,
+          "InputIDs": [
+            -1,
+            -1,
+            -1
+          ],
+          "SetupFlag": false,
+          "IsElement": false,
+          "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
+          "Type": 9
+        },
+        {
+          "Coordinates": [
+            368.73797607421875,
+            42.22784423828125
+          ],
+          "Map_Coordinates": [
+            0.0,
+            0.0
+          ],
+          "Index": 0,
+          "LEDCount": 1,
+          "PositionCount": 1,
+          "LedsPerDetent": 1,
+          "EncoderOffset": 0,
+          "InputIDs": [
+            -1,
+            -1,
+            -1
+          ],
+          "SetupFlag": false,
+          "IsElement": false,
+          "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
+          "Type": 9
+        },
+        {
+          "Coordinates": [
+            387.467529296875,
+            42.7232666015625
+          ],
+          "Map_Coordinates": [
+            0.0,
+            0.0
+          ],
+          "Index": 0,
+          "LEDCount": 1,
+          "PositionCount": 1,
+          "LedsPerDetent": 1,
+          "EncoderOffset": 0,
+          "InputIDs": [
+            -1,
+            -1,
+            -1
+          ],
+          "SetupFlag": false,
+          "IsElement": false,
+          "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
+          "Type": 9
+        },
+        {
+          "Coordinates": [
+            406.18856811523438,
+            43.4744758605957
+          ],
+          "Map_Coordinates": [
+            0.0,
+            0.0
+          ],
+          "Index": 0,
+          "LEDCount": 1,
+          "PositionCount": 1,
+          "LedsPerDetent": 1,
+          "EncoderOffset": 0,
+          "InputIDs": [
+            -1,
+            -1,
+            -1
+          ],
+          "SetupFlag": false,
+          "IsElement": false,
+          "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
+          "Type": 9
+        },
+        {
+          "Coordinates": [
+            424.89566040039062,
+            44.515834808349609
+          ],
+          "Map_Coordinates": [
+            0.0,
+            0.0
+          ],
+          "Index": 0,
+          "LEDCount": 1,
+          "PositionCount": 1,
+          "LedsPerDetent": 1,
+          "EncoderOffset": 0,
+          "InputIDs": [
+            -1,
+            -1,
+            -1
+          ],
+          "SetupFlag": false,
+          "IsElement": false,
+          "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
+          "Type": 9
+        },
+        {
+          "Coordinates": [
+            443.57940673828125,
+            45.913261413574219
+          ],
+          "Map_Coordinates": [
+            0.0,
+            0.0
+          ],
+          "Index": 0,
+          "LEDCount": 1,
+          "PositionCount": 1,
+          "LedsPerDetent": 1,
+          "EncoderOffset": 0,
+          "InputIDs": [
+            -1,
+            -1,
+            -1
+          ],
+          "SetupFlag": false,
+          "IsElement": false,
+          "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
+          "Type": 9
+        },
+        {
+          "Coordinates": [
+            462.2216796875,
+            47.781585693359375
+          ],
+          "Map_Coordinates": [
+            0.0,
+            0.0
+          ],
+          "Index": 0,
+          "LEDCount": 1,
+          "PositionCount": 1,
+          "LedsPerDetent": 1,
+          "EncoderOffset": 0,
+          "InputIDs": [
+            -1,
+            -1,
+            -1
+          ],
+          "SetupFlag": false,
+          "IsElement": false,
+          "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
+          "Type": 9
+        },
+        {
+          "Coordinates": [
+            480.78131103515625,
+            50.336017608642578
+          ],
+          "Map_Coordinates": [
+            0.0,
+            0.0
+          ],
+          "Index": 0,
+          "LEDCount": 1,
+          "PositionCount": 1,
+          "LedsPerDetent": 1,
+          "EncoderOffset": 0,
+          "InputIDs": [
+            -1,
+            -1,
+            -1
+          ],
+          "SetupFlag": false,
+          "IsElement": false,
+          "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 9
         },
         {
@@ -702,6 +1110,7 @@
           "LEDCount": 1,
           "PositionCount": 1,
           "LedsPerDetent": 1,
+          "EncoderOffset": 0,
           "InputIDs": [
             -1,
             -1,
@@ -710,328 +1119,7 @@
           "SetupFlag": false,
           "IsElement": false,
           "AntiClockwiseEncoder": false,
-          "Type": 9
-        },
-        {
-          "Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Map_Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Index": 0,
-          "LEDCount": 1,
-          "PositionCount": 1,
-          "LedsPerDetent": 1,
-          "InputIDs": [
-            -1,
-            -1,
-            -1
-          ],
-          "SetupFlag": false,
-          "IsElement": false,
-          "AntiClockwiseEncoder": false,
-          "Type": 9
-        },
-        {
-          "Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Map_Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Index": 0,
-          "LEDCount": 1,
-          "PositionCount": 1,
-          "LedsPerDetent": 1,
-          "InputIDs": [
-            -1,
-            -1,
-            -1
-          ],
-          "SetupFlag": false,
-          "IsElement": false,
-          "AntiClockwiseEncoder": false,
-          "Type": 9
-        },
-        {
-          "Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Map_Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Index": 0,
-          "LEDCount": 1,
-          "PositionCount": 1,
-          "LedsPerDetent": 1,
-          "InputIDs": [
-            -1,
-            -1,
-            -1
-          ],
-          "SetupFlag": false,
-          "IsElement": false,
-          "AntiClockwiseEncoder": false,
-          "Type": 9
-        },
-        {
-          "Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Map_Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Index": 0,
-          "LEDCount": 1,
-          "PositionCount": 1,
-          "LedsPerDetent": 1,
-          "InputIDs": [
-            -1,
-            -1,
-            -1
-          ],
-          "SetupFlag": false,
-          "IsElement": false,
-          "AntiClockwiseEncoder": false,
-          "Type": 9
-        },
-        {
-          "Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Map_Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Index": 0,
-          "LEDCount": 1,
-          "PositionCount": 1,
-          "LedsPerDetent": 1,
-          "InputIDs": [
-            -1,
-            -1,
-            -1
-          ],
-          "SetupFlag": false,
-          "IsElement": false,
-          "AntiClockwiseEncoder": false,
-          "Type": 9
-        },
-        {
-          "Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Map_Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Index": 0,
-          "LEDCount": 1,
-          "PositionCount": 1,
-          "LedsPerDetent": 1,
-          "InputIDs": [
-            -1,
-            -1,
-            -1
-          ],
-          "SetupFlag": false,
-          "IsElement": false,
-          "AntiClockwiseEncoder": false,
-          "Type": 9
-        },
-        {
-          "Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Map_Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Index": 0,
-          "LEDCount": 1,
-          "PositionCount": 1,
-          "LedsPerDetent": 1,
-          "InputIDs": [
-            -1,
-            -1,
-            -1
-          ],
-          "SetupFlag": false,
-          "IsElement": false,
-          "AntiClockwiseEncoder": false,
-          "Type": 9
-        },
-        {
-          "Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Map_Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Index": 0,
-          "LEDCount": 1,
-          "PositionCount": 1,
-          "LedsPerDetent": 1,
-          "InputIDs": [
-            -1,
-            -1,
-            -1
-          ],
-          "SetupFlag": false,
-          "IsElement": false,
-          "AntiClockwiseEncoder": false,
-          "Type": 9
-        },
-        {
-          "Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Map_Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Index": 0,
-          "LEDCount": 1,
-          "PositionCount": 1,
-          "LedsPerDetent": 1,
-          "InputIDs": [
-            -1,
-            -1,
-            -1
-          ],
-          "SetupFlag": false,
-          "IsElement": false,
-          "AntiClockwiseEncoder": false,
-          "Type": 9
-        },
-        {
-          "Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Map_Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Index": 0,
-          "LEDCount": 1,
-          "PositionCount": 1,
-          "LedsPerDetent": 1,
-          "InputIDs": [
-            -1,
-            -1,
-            -1
-          ],
-          "SetupFlag": false,
-          "IsElement": false,
-          "AntiClockwiseEncoder": false,
-          "Type": 9
-        },
-        {
-          "Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Map_Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Index": 0,
-          "LEDCount": 1,
-          "PositionCount": 1,
-          "LedsPerDetent": 1,
-          "InputIDs": [
-            -1,
-            -1,
-            -1
-          ],
-          "SetupFlag": false,
-          "IsElement": false,
-          "AntiClockwiseEncoder": false,
-          "Type": 9
-        },
-        {
-          "Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Map_Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Index": 0,
-          "LEDCount": 1,
-          "PositionCount": 1,
-          "LedsPerDetent": 1,
-          "InputIDs": [
-            -1,
-            -1,
-            -1
-          ],
-          "SetupFlag": false,
-          "IsElement": false,
-          "AntiClockwiseEncoder": false,
-          "Type": 9
-        },
-        {
-          "Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Map_Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Index": 0,
-          "LEDCount": 1,
-          "PositionCount": 1,
-          "LedsPerDetent": 1,
-          "InputIDs": [
-            -1,
-            -1,
-            -1
-          ],
-          "SetupFlag": false,
-          "IsElement": false,
-          "AntiClockwiseEncoder": false,
-          "Type": 9
-        },
-        {
-          "Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Map_Coordinates": [
-            0.0,
-            0.0
-          ],
-          "Index": 0,
-          "LEDCount": 1,
-          "PositionCount": 1,
-          "LedsPerDetent": 1,
-          "InputIDs": [
-            -1,
-            -1,
-            -1
-          ],
-          "SetupFlag": false,
-          "IsElement": false,
-          "AntiClockwiseEncoder": false,
+          "ReverseEncoderButtonIds": false,
           "Type": 9
         }
       ]
